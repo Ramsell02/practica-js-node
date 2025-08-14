@@ -1,0 +1,19 @@
+body{
+    background-image: url(../img/fondo.jpg);
+}
+
+#principal {
+    background-color: antiquewhite;
+    text-align: center;
+}
+#segundaria {
+    background-color: crimson;
+    text-align: left;
+
+    
+}
+#gondola{
+    font-style: italic;
+    color: yellow;
+    size: 50%;
+}

@@ -1,0 +1,11 @@
+{
+  "productos": [
+    {
+      "producto": "sasrdina",
+      "precio": "240",
+      "stock": "45",
+      "categoria": "alimento",
+      "id": "50e8"
+    }
+  ]
+}
